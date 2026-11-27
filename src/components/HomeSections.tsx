@@ -409,8 +409,10 @@ export function SiteFooter() {
     <footer className="border-t border-white/10 bg-navy py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
+          
           {/* <Logo tone="light" tagline={false} /> */}
           <img src="/electrorama-logo.png" className="w-50 "/>
+
           <p className="max-w-md text-center text-xs leading-relaxed text-white/50 sm:text-left">
             {SITE.footer.about}
           </p>
