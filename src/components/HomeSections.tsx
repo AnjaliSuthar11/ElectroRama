@@ -228,8 +228,14 @@ export function Projects() {
 /* ------------------------------------------------------------------ */
 export function WhyChoose() {
   return (
-    <section id="why-choose" className="bg-navy py-20">
+   <section
+  id="why-choose"
+  className="relative bg-navy py-20 bg-[url('/Electrorama-banner-(1280x720).jpg')] bg-cover bg-center"
+>
+  <div className="absolute inset-0 bg-navy/70" />
+  <div className="relative z-10">
       <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_2.2fr] lg:gap-8 lg:px-8">
+        
         <div>
           <h2 className="font-display text-3xl font-bold text-white sm:text-4xl">
             {SITE.whyChoose.title}
@@ -250,6 +256,7 @@ export function WhyChoose() {
           ))}
         </div>
       </div>
+</div>
     </section>
   );
 }
@@ -298,7 +305,13 @@ export function Contact() {
   const [submitted, setSubmitted] = useState(false);
 
   return (
-    <section id="contact" className="bg-navy py-20">
+    <section id="contact" className="relative bg-navy py-20 bg-[url('/Electrorama-banner-(1280x720).jpg')] bg-cover bg-center">
+    
+  <div className="absolute inset-0 bg-navy/70" />
+
+    <div className="relative z-10">
+
+  
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
         {/* left pitch */}
         <div>
@@ -381,6 +394,9 @@ export function Contact() {
           )}
         </div>
       </div>
+
+</div>
+
     </section>
   );
 }
@@ -393,7 +409,8 @@ export function SiteFooter() {
     <footer className="border-t border-white/10 bg-navy py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
-          <Logo tone="light" tagline={false} />
+          {/* <Logo tone="light" tagline={false} /> */}
+          <img src="/electrorama-logo.png" className="w-50 "/>
           <p className="max-w-md text-center text-xs leading-relaxed text-white/50 sm:text-left">
             {SITE.footer.about}
           </p>
