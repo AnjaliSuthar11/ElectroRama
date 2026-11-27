@@ -31,7 +31,7 @@ export const Route = createFileRoute("/")({
 function IndexPage() {
   return (
     <div className="min-h-screen bg-background font-sans antialiased">
-      <IntroCurtain />
+      {/* <IntroCurtain /> */}
       <SiteHeader />
       <main>
         <HeroBlock />

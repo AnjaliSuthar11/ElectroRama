@@ -22,7 +22,8 @@ export default function SiteHeader() {
     >
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <a href="#home" aria-label={SITE.brand.name}>
-          <Logo tone="light" />
+          {/* <Logo tone="light" /> */}
+          <img src="/electrorama-logo.png" className="h-10"/>
         </a>
 
         {/* desktop nav */}
@@ -43,7 +44,7 @@ export default function SiteHeader() {
         <div className="flex items-center gap-3">
           <a
             href="#contact"
-            className="group hidden items-center gap-2 rounded-full bg-gradient-to-r from-primary to-primary-glow px-6 py-2.5 text-sm font-semibold text-white shadow-[0_8px_24px_-8px_oklch(0.62_0.22_300/0.6)] transition-transform hover:scale-[1.03] sm:inline-flex"
+            className="group hidden items-center gap-2 rounded-full bg-[#9E895F] px-6 py-2.5 text-sm font-semibold text-white shadow-[0_8px_24px_-8px_oklch(0.62_0.22_300/0.6)] transition-transform hover:scale-[1.03] sm:inline-flex"
           >
             {SITE.navCta}
             <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />

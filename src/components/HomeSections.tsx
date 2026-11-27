@@ -8,15 +8,17 @@ import Logo from "@/components/Logo";
 /* ------------------------------------------------------------------ */
 export function HeroBlock() {
   return (
-    <section id="home" className="relative overflow-hidden bg-navy">
+    <section id="home" className="relative overflow-hidden bg-[#070707]">
       {/* cinema image backdrop */}
       <img
         src={SITE.hero.image}
         alt="Cinema auditorium with immersive AV"
         className="absolute inset-0 h-full w-full object-cover opacity-55"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/80 to-navy/20" />
-      <div className="absolute inset-0 bg-gradient-to-b from-navy/80 via-transparent to-primary-glow/40" />
+
+      {/* undo it , if want colourful */}
+      {/* <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/80 to-navy/20" />
+      <div className="absolute inset-0 bg-gradient-to-b from-navy/80 via-transparent to-primary-glow/40" /> */}
 
       <div className="relative mx-auto max-w-7xl px-4 pt-36 pb-12 sm:px-6 lg:px-8">
         <div className="max-w-xl">
@@ -25,7 +27,7 @@ export function HeroBlock() {
             
             {SITE.hero.titleLine2}
             <br />
-            <span className=" text-gradient-brand">{SITE.hero.highlight}</span>
+            <span className=" text-[#CCB179]">{SITE.hero.highlight}</span>
          
             {SITE.hero.titleLine3}
           </h1>
@@ -40,7 +42,7 @@ export function HeroBlock() {
                 key={badge.title}
                 className="flex items-center gap-2.5 rounded-lg border border-white/15 bg-white/5 px-3 py-2 backdrop-blur-sm"
               >
-                <span className="flex size-8 items-center justify-center rounded-md bg-gradient-to-br from-primary to-primary-glow">
+                <span className="flex size-8 items-center justify-center rounded-md bg-gradient-to-br from-[#E0B674] to-[#E0B674]-glow">
                   <badge.icon className="size-4 text-white" />
                 </span>
                 <span className="text-xs leading-tight font-semibold text-white">
@@ -55,7 +57,7 @@ export function HeroBlock() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a
               href="#solutions"
-              className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-primary to-primary-glow px-7 py-3 text-sm font-semibold text-white shadow-[0_10px_30px_-10px_oklch(0.62_0.22_300/0.7)] transition-transform hover:scale-[1.03]"
+              className="group inline-flex items-center gap-2 rounded-full bg-[#9F895F] px-7 py-3 text-sm font-semibold text-white shadow-[0_10px_30px_-10px_oklch(0.62_0.22_300/0.7)] transition-transform hover:scale-[1.03]"
             >
               {SITE.hero.primaryCta}
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
